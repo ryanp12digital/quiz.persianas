@@ -2,7 +2,13 @@
 <html lang="en">
   <head>
     <!-- Google Tag Manager -->
-    <script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+    <script>
+    // Aviso de cookies: com recusa guardada, GTM e Pixel nao carregam; fbq vira no-op e dataLayer segue existindo.
+    (function(){var d=false;try{d=localStorage.getItem('quiz-cookie-consent')==='denied'}catch(e){}
+    window.dataLayer=window.dataLayer||[];
+    if(d){window.__quizTagsOn=false;window.fbq=function(){};}else{window.__quizTagsOn=true;}})();
+    </script>
+    <script>if(window.__quizTagsOn)(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
     new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
     j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
     'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
@@ -10,7 +16,7 @@
     <!-- End Google Tag Manager -->
     <!-- Meta Pixel Code -->
     <script>
-    !function(f,b,e,v,n,t,s)
+    if(window.__quizTagsOn){!function(f,b,e,v,n,t,s)
     {if(f.fbq)return;n=f.fbq=function(){n.callMethod?
     n.callMethod.apply(n,arguments):n.queue.push(arguments)};
     if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
@@ -19,7 +25,7 @@
     s.parentNode.insertBefore(t,s)}(window, document,'script',
     'https://connect.facebook.net/en_US/fbevents.js');
     fbq('init', '938045838663840');
-    fbq('track', 'PageView');
+    fbq('track', 'PageView');}
     </script>
     <!-- End Meta Pixel Code -->
     <meta charset="UTF-8" />

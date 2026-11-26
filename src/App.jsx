@@ -8,6 +8,7 @@ import QuizV5 from './v5/QuizV5';
 import QuizV6 from './v6/QuizV6';
 import ThankYouPage from './pages/ThankYouPage';
 import Dashboard from './pages/Dashboard';
+import CookieConsent from './components/CookieConsent';
 
 function App() {
   return (
@@ -29,6 +30,7 @@ function App() {
         {/* Fallback para qualquer outra rota */}
         <Route path="*" element={<Navigate to="/quiz/v1" replace />} />
       </Routes>
+      <CookieConsent />
     </Router>
   );
 }
